@@ -6,7 +6,7 @@ ssh-keygen -t rsa -b 4096 -C "willis.bryan@live.com"
 Ensure ssh-agent is enabled
 ```bash
 eval "$(ssh-agent -s)"
-
+```
 Add key to agent
 ```bash
 ssh-add ~/.ssh/id_rsa
