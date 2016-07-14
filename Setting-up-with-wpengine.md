@@ -30,6 +30,7 @@ If it's local you can add it like this
 ```bash
 cd ~/path/to/my-repo
 git remote add staging git@git.wpengine.com:staging/d.git
+git remote set-url --add origin ssh://git@bitbucket.org/user/myproject.git
 ```
 
 git push staging master
